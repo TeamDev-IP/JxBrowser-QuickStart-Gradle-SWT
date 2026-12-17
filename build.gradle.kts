@@ -51,7 +51,7 @@ kotlin {
 }
 
 jxbrowser {
-    version = "9.7.0"
+    version = "9.7.1"
 }
 
 dependencies {
